@@ -1,9 +1,8 @@
 # Minutes requirements for CECAN site
 
 
-Discussion of needs on a section/per content type basis:
+Requirements gathering session with Kirstie Hatcher and Julia Warsap on 22/03/2016
 
-* Home page, with: introductory copy, imagery, CECAN logo, partner logos area, social media feed, news blog feed
 * About Us - more detailed text about the centre and its work. It will be implemented with a static page     
 * People - gallery of headshot photos, which can be clicked through to individual biog pages. This will require an specific content type, with the following fields:
  * First name
@@ -25,9 +24,29 @@ Discussion of needs on a section/per content type basis:
     * Closed
   * Contact: e-mail field
   * Audience: text field (expected audience of the event, e.g. researchers)
-*      
-
-Automatic sections/blocks
+* Home page, with: introductory copy, imagery, CECAN logo, partner logos area, social media feed, news blog feed. This will be a static page, with a slideshow. This should provide a good overview of the main four areas/ideas: complexity, environment, food, [missing one]. 
+* Layout
+ * Main CECAN LOGO on top
+ * Main menu, with the following items:
+   * Home
+   * About us
+   * Collaborating partners
+   * People: This will link to a landing page with a grid with presenting the picture, first name + last name and job title of the team members. They will be sorted alphabetically (DESC BY last_name).
+   * Events: This will link to a landing page, including a description + a block with the 3 latest blog posts, with a pager. The teaser and the title will be displayed.
+   * Publications
+   * Patterns book (TO-REVIEW)
+   * Blog: This will link to a landing page, including a description + a block with the 3 latest blog posts, with a pager. The teaser and the title will be displayed.
+  * Right side bar, displayed across the whole site
+   * Twitter timeline
+   * Facebook timeline
+   * Blog feed: links to the latest 3 blog post, linked to the node.
+   * Calendar: displaying the events
+ * Breadcrumbs
+ * Main page
+ * Footer
+  * Founders logos
+  * Disclaimer + extra information (login, license, ...)
+  * Social network accounts and contact: Twitter + FB + LI + e-mail address
 Social network accounts
 Sitemap
  

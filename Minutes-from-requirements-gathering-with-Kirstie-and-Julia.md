@@ -50,11 +50,8 @@ Requirements gathering session with Kirstie Hatcher and Julia Warsap on 22/03/20
 Social network accounts
 Sitemap
  
-Overview and tour on possible themes (I will prepare a list for this which we can explore together tomorrow)
-Resources: imagery, logos, profiles, pictures, etc.
- 
-Roles and moderation
-Hosting. Domain transfer
- 
-Training session and future maintenance
+* Themes. The site will be built using https://www.drupal.org/project/businessgroup_zymphonies_theme . A demo can be found at http://demo.zymphonies.com/free-theme/d8/businessgroup-zymphonies-theme/
+* Roles and moderation. At least administrators. Depending on the the Patterns book, it might be necessary to create another role for CECAN members, with special permissions. These accounts will be manually created by administrators (no need for open registration).
+* Hosting. Domain transfer: It will be hosted at dusty. The domain is hold by Nigel. Contact him to deploy the first beta version.
+* Training session: a training session will be held with the administrators of the site, in a similar way as with ERIE, 
 Development schedule and delivery date

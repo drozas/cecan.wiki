@@ -53,5 +53,9 @@ Sitemap
 * Themes. The site will be built using https://www.drupal.org/project/businessgroup_zymphonies_theme . A demo can be found at http://demo.zymphonies.com/free-theme/d8/businessgroup-zymphonies-theme/
 * Roles and moderation. At least administrators. Depending on the the Patterns book, it might be necessary to create another role for CECAN members, with special permissions. These accounts will be manually created by administrators (no need for open registration).
 * Hosting. Domain transfer: It will be hosted at dusty. The domain is hold by Nigel. Contact him to deploy the first beta version.
-* Training session: a training session will be held with the administrators of the site, in a similar way as with ERIE, 
-Development schedule and delivery date
+* Training session: a training session will be held with the administrators of the site, in a similar way as with ERIE (see https://github.com/CRESS-Surrey/erie_website_code/wiki/Notes-for-training-session), with the final version, before the official launch.
+* Development schedule and delivery date
+ * Alpha version for 13/04/2016
+ * Beta version 30/04/2016
+ * Training session
+ * Final version should be ready by 15/05/2016 (probably before!)

@@ -25,7 +25,7 @@ Requirements gathering session with Kirstie Hatcher and Julia Warsap on 22/03/20
   * Contact: e-mail field
   * Audience: text field (expected audience of the event, e.g. researchers)
 * Home page, with: introductory copy, imagery, CECAN logo, partner logos area, social media feed, news blog feed. This will be a static page, with a slideshow. This should provide a good overview of the main four areas/ideas: complexity, environment, food, [missing one]. 
-* Layout (see [sketch](https://github.com/drozas/cecan/files/184568/sketch.pdf))
+* Layout
  * Main CECAN LOGO on top
  * Main menu, with the following items:
    * Home
@@ -47,7 +47,10 @@ Requirements gathering session with Kirstie Hatcher and Julia Warsap on 22/03/20
   * Founders logos
   * Disclaimer + extra information (login, license, ...)
   * Social network accounts and contact: Twitter + FB + LI + e-mail address
- 
+
+Sketch:
+![](https://cloud.githubusercontent.com/assets/1962473/13960215/50d6f318-f04f-11e5-9b56-0c6924d97851.png) 
+
 * Themes. The site will be built using https://www.drupal.org/project/businessgroup_zymphonies_theme . A demo can be found at http://demo.zymphonies.com/free-theme/d8/businessgroup-zymphonies-theme/
 * Roles and moderation. At least administrators. Depending on the the Patterns book, it might be necessary to create another role for CECAN members, with special permissions. These accounts will be manually created by administrators (no need for open registration).
 * Hosting. Domain transfer: It will be hosted at dusty. The domain is hold by Nigel. Contact him to deploy the first beta version.

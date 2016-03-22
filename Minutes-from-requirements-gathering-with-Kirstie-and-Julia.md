@@ -25,7 +25,7 @@ Requirements gathering session with Kirstie Hatcher and Julia Warsap on 22/03/20
   * Contact: e-mail field
   * Audience: text field (expected audience of the event, e.g. researchers)
 * Home page, with: introductory copy, imagery, CECAN logo, partner logos area, social media feed, news blog feed. This will be a static page, with a slideshow. This should provide a good overview of the main four areas/ideas: complexity, environment, food, [missing one]. 
-* Layout
+* Layout (see [sketch](https://github.com/drozas/cecan/files/184568/sketch.pdf))
  * Main CECAN LOGO on top
  * Main menu, with the following items:
    * Home

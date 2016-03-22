@@ -47,8 +47,6 @@ Requirements gathering session with Kirstie Hatcher and Julia Warsap on 22/03/20
   * Founders logos
   * Disclaimer + extra information (login, license, ...)
   * Social network accounts and contact: Twitter + FB + LI + e-mail address
-Social network accounts
-Sitemap
  
 * Themes. The site will be built using https://www.drupal.org/project/businessgroup_zymphonies_theme . A demo can be found at http://demo.zymphonies.com/free-theme/d8/businessgroup-zymphonies-theme/
 * Roles and moderation. At least administrators. Depending on the the Patterns book, it might be necessary to create another role for CECAN members, with special permissions. These accounts will be manually created by administrators (no need for open registration).

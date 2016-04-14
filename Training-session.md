@@ -36,7 +36,7 @@
 * Blog post
  * Landing page vs node page
  * Includes a body (trimmed to 1K for view)
- * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
+ * _Hands on: Creating a project page. Checking the contents in view and node._
 
 * Publications page
  * Similar to basic page, but allows to upload files in the server.

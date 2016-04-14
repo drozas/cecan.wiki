@@ -4,7 +4,7 @@
 
 * Logging in and updating the password
 * Content administration: key part
-* Structure, appearance, extend, configuration: dev
+* Structure, appearance, extend, configuration: development (possibility of upgrading role)
 * People and reports
 * Shortcuts to admin functionalities
 

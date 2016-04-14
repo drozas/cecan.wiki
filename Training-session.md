@@ -4,7 +4,7 @@
 
 * Logging in and updating the password
 * Content administration
- * Inline edition:
+ * Inline edition
  * Administration via main panel (advanced):
   * Contents: filtering and bulk operations
   * Files

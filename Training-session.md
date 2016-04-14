@@ -62,6 +62,9 @@
  * Contents plan: "hard-coded" vs content admins
   * Everything we have seen can be edited/populated by you
   * "hard-coded": slideshow, funding entities logos, menus, social media blocks
+ * Development:
+  * Final deployment
+  * Domain configuration
 
 ## Any questions?
 

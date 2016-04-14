@@ -55,9 +55,12 @@
   * Creating your own bootstrap grid: https://getbootstrap.com/examples/grid/ [responsive]
 
 ## Next steps
- * Review that all the projects have all the information. E.g.: http://cress.soc.surrey.ac.uk/erie/projects/engaging-humber-%E2%80%93-developing-model
- * Some of the profiles lack information (e.g. http://cress.soc.surrey.ac.uk/erie/node/43) or have a wrong link (e.g. http://cress.soc.surrey.ac.uk/erie/node/17)
- * Quality of the images.
+ * Explaining changes with respect to requirements:
+  * Contact form in footer menu
+  * Event calendar in footer menu
+ * Contents plan: "hard-coded" vs content admins
+  * Everything we have seen can be edited/populated by you
+  * "hard-coded": slideshow, funding entities logos, footer, social media blocks
 
 ## Any questions?
 

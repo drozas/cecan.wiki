@@ -3,10 +3,14 @@
 ## General overview
 
 * Logging in and updating the password
-* Content administration: key part
+* Content administration
+ * Inline edition:
+ * Administration via main panel (advanced):
+  * Contents: filtering and bulk operations
+  * Files
 * Structure, appearance, extend, configuration: development (possibility of upgrading role)
 * People and reports
-* Shortcuts to admin functionalities
+* Reports: logs, top access denied/missing pages
 
 ## Content types:
 
@@ -16,19 +20,26 @@
  * Publish/unpublish
  * Extra options
  * _Hands on: Editing a basic page. Reverting the changes_
+ * Type for: home, about us, collaborating partners, patterns books and landing pages
+
+* CECAN member profile
+ * Includes first name, last name, position (all test), picture and more information (url). 
+ * Title is mandatory (although is invisible in landing page) - advice about standard naming
+ * _Hands on: Creating a team member page. Checking the contents in view and node._
+
+* Events
+ * Landing page vs node page
+ * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
+ * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
+
+* Blog post
+ * Landing page vs node page
+ * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
+ * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
 
 * Publications page
  * Similar to basic page, but allows to upload files in the server.
  * _Hands on: Editing the publications page and adding some PDF files_
-
-* Project page
- * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
- * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
-
-* Team member
- * Includes first name, last name, position (all test), picture and more information (url). 
- * Title is mandatory (although is invisible in landing page) - advice about standard naming
- * _Hands on: Creating a team member page. Checking the contents in view and node._
 
 ## Day-to-day of contents administration:
 

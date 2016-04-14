@@ -23,18 +23,19 @@
  * Type for: home, about us, collaborating partners, patterns books and landing pages
 
 * CECAN member profile
- * Includes first name, last name, position (all test), picture and more information (url). 
+ * Landing page vs node page
+ * Includes first name, last name, position, picture and bio. * fields are mandatory
  * Title is mandatory (although is invisible in landing page) - advice about standard naming
  * _Hands on: Creating a team member page. Checking the contents in view and node._
 
 * Events
  * Landing page vs node page
- * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
- * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
+ * Includes a body (trimmed to 1K for view), status, contact (e-mail address) and start/end date.
+ * _Hands on: Creating a project page. Checking the contents in view and node._
 
 * Blog post
  * Landing page vs node page
- * Includes a hook field (only for landing page), project image (it will be resized automatically in each section), leader, contact (e-mail address) and start date.
+ * Includes a body (trimmed to 1K for view
  * _Hands on: Creating a project page. Setting the URL path. Checking the contents in view and node._
 
 * Publications page
@@ -49,8 +50,11 @@
    * _Hands on: Filtering by content type. Editing a member page._
  * Via the edit tab
    * _Hands on: Editing a basic page._
+* Advanced edition:
+  * Use of templates
+  * Creating your own bootstrap grid: https://getbootstrap.com/examples/grid/ [responsive]
 
-## Possible improvement in the contents
+## Next steps
  * Review that all the projects have all the information. E.g.: http://cress.soc.surrey.ac.uk/erie/projects/engaging-humber-%E2%80%93-developing-model
  * Some of the profiles lack information (e.g. http://cress.soc.surrey.ac.uk/erie/node/43) or have a wrong link (e.g. http://cress.soc.surrey.ac.uk/erie/node/17)
  * Quality of the images.

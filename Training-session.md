@@ -51,6 +51,7 @@
  * Via the edit tab
    * _Hands on: Editing a basic page._
 * Advanced edition:
+  * _Hands on: Bulk operation for all [test] contents._
   * Use of templates
   * Creating your own bootstrap grid: https://getbootstrap.com/examples/grid/ [responsive]
 

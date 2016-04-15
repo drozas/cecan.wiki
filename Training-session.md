@@ -26,17 +26,17 @@
  * Landing page vs node page
  * Includes first name, last name, position, picture and bio. * fields are mandatory
  * Title is mandatory (although is invisible in landing page) - advice about standard naming
- * _Hands on: Creating a team member page. Checking the contents in view and node._
+ * _Hands on: Creating a cecan member page. Checking the contents in view and node._
 
 * Events
  * Landing page vs node page
  * Includes a body (trimmed to 1K for view), status, contact (e-mail address) and start/end date.
- * _Hands on: Creating a project page. Checking the contents in view and node._
+ * _Hands on: Creating an event page. Checking the contents in view and node._
 
 * Blog post
  * Landing page vs node page
  * Includes a body (trimmed to 1K for view)
- * _Hands on: Creating a project page. Checking the contents in view and node._
+ * _Hands on: Creating a blog post. Checking the contents in view and node._
 
 * Publications page
  * Similar to basic page, but allows to upload files in the server.

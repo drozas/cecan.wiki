@@ -1,4 +1,4 @@
-# Notes for training session on XX/04/2016 with Kirstie and Julia
+# Notes for training session on 26/04/2016 (11AM-2PM) with Kirstie and Julia
 
 ## General overview
 

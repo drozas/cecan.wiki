@@ -8,7 +8,7 @@
 
 # Training
 
-## General overview
+## Quick general overview
 
 * Logging in and updating the password
 * Content administration
@@ -19,6 +19,7 @@
 * Structure, appearance, extend, configuration: development (possibility of upgrading role)
 * People and reports
 * Reports: logs, top access denied/missing pages
+* Basic Drupal terminology: content types, nodes, roles and taxonomies
 
 ## Content types:
 

@@ -1,5 +1,13 @@
 # Notes for training session on 26/04/2016 (10.30AM-1.30PM) with Kirstie and Julia
 
+# Beta review
+ * Explaining changes with respect to requirements:
+  * Contact form in footer menu
+  * Event calendar in footer menu
+ * Go through issues provided by Julia and Kirstie: https://github.com/drozas/cecan/issues/25
+
+# Training
+
 ## General overview
 
 * Logging in and updating the password
@@ -56,9 +64,6 @@
   * Creating your own bootstrap grid: https://getbootstrap.com/examples/grid/ [responsive]
 
 ## Next steps
- * Explaining changes with respect to requirements:
-  * Contact form in footer menu
-  * Event calendar in footer menu
  * Contents plan: "hard-coded" vs content admins
   * Everything we have seen can be edited/populated by you
   * "hard-coded": slideshow, funding entities logos, menus, social media blocks

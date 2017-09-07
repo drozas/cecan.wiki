@@ -12,8 +12,14 @@
 5. Videos will remain, but the template will change to include a padding after the title. The design with 2 columns will remain, but the size of the thumbnail will be smaller.
 [?] Should this be kept in the main menu? Which title? 
 6. The events content type will remain as it is, but the views will be changed. Instead of two views with a list of forthcoming and past events, there will be a single landing page with the block of current events by default, and a link (ideally a tab) for the previous events.
-7. Join us will be renamed to fellowship, this includes refactoring the urls for SEO purposes. The static contents from the landing page will be removed.
+7. Join us will be renamed to "Fellowships", this includes refactoring the urls for SEO purposes. The static contents from the landing page will be removed.
 8. Blog content type will be updated to include a new field "category". Categories are open for editors. The landing page of the blogs will include a new block displaying these categories sorted alphabetically to filter by them. This will require also templates for the taxonomy formatting. 
 9. Case studies. A new content type will be created for the case studies. The content type will have a body, thumbnail and title. The details about the size of the thumbnail will be asked to the editorial team during the development. Case studies will be included in the main menu, linking to a landing page with a block presenting a 3 columns grid linking to the case studies.
 10. The resources page will remain being a static one, editors will change the order. It was encourage to use the "Publication files" field to upload the document, instead of hosting them in third party services
 [?] The following formats are currently supported: pdf ppt odp txt xlsx.  Do we need any other formats to be supported?
+11. Homepage. The menu entry will be removed from the main menu, as well as the slideshow. The rest of contents will be edited from the editorial team (this is currently a static page)
+12. Blocks: remove the Facebook block. Set the news block.
+[?] Should we display Twitter + News + Blog Post blocks only in the homepage or everywhere. I don't recall what we decided at the end.
+13. Analytics: done, to be budgeted
+14. Maintenance (core and contrib): done, to be budgeted
+15. Configure the site to use HTTPS, using a https://letsencrypt.org/ certificate

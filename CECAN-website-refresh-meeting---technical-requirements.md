@@ -1,5 +1,14 @@
-Clarifications
+## Clarifications
 
 * This document refers only to the requirements that are related to the technical part, not editorial ones. It was explained that many of the points raised on https://docs.google.com/spreadsheets/d/1SCCjSC6t-j0QNTnv9507ws9SRgV0phBOBd93d6g0Hvo/edit#gid=1379744164 are actually depending on the content rather than on the technical side.
 * We went through the comments at https://docs.google.com/spreadsheets/d/1SCCjSC6t-j0QNTnv9507ws9SRgV0phBOBd93d6g0Hvo/edit#gid=1379744164 , but some of these were discarded and new requirements arose. This document reflects the latest version of these requirements (technical ones)
 
+## Technical requirements
+
+1. Create a clone of the current site and place it into dusty (dev). The development and new contents will be available in this site, and the database will be dump into the production site (prod). The editorial team will be responsible to synchronise the changes between the prod and dev which are carried out during the development period.
+2. The theme will be changed. The idea of hiring a themer to design a custom one was discarded. Instead, David will submit a list of Drupal themes (free or premium) which satisfy the requirements (e.g. responsive) to all the team. David will carry out the tweaking, reconfigure the templates, etc. but not mayor changes in the new theme should be done.
+3. The current "About Cecan" entry in the menu will point to who-are-we instead. A landing page will be created, as a static pages. This will also require to refactor the urls for SEO purposes. The current Mission and Related Centres nodes will be unpublished.
+4. The current news entry in the menu will disappear. The current view will be maintained, however, but only accessible through a new block which will be present all around the site with the latest news (similar to the current one on blog post, but with an extra option)
+5. Videos will remain, but the template will change to include a padding after the title. The design with 2 columns will remain, but the size of the thumbnail will be smaller.
+[?] Should this be kept in the main menu? Which title? 
+6. The events content type will remain as it is, but the views will be changed. Instead of two views with a list of forthcoming and past events, there will be a single landing page with the block of current events by default, and a link (ideally a tab) for the previous events.

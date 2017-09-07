@@ -31,7 +31,10 @@
 * Development and new contents will be carried out afterwards
 * Once everything is ready in dev, the database and code will be pushed into the current CECAN site (prod)
 
-Pete's feedback (to incorporate)
+***
+
+
+## Pete's feedback (to incorporate)
 
 ` Hey, `
 

@@ -23,3 +23,10 @@
 13. Analytics: done, to be budgeted
 14. Maintenance (core and contrib): done, to be budgeted
 15. Configure the site to use HTTPS, using a https://letsencrypt.org/ certificate
+
+## Workflow and timing
+* Nigel agreed to start with the development after the 18th September (after David will submit last changes in PhD :-)
+* David will prepare a budget that day and send for approval
+* First task will be to clone the site and offer a list of themes to choose. 
+* Development and new contents will be carried out afterwards
+* Once everything is ready in dev, the database and code will be pushed into the current CECAN site (prod)

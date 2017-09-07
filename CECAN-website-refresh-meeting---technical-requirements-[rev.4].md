@@ -30,3 +30,24 @@
 * First task will be to clone the site and offer a list of themes to choose
 * Development and new contents will be carried out afterwards
 * Once everything is ready in dev, the database and code will be pushed into the current CECAN site (prod)
+
+Pete's feedback (to incorporate)
+
+` Hey, `
+
+`Good to see you - v thorough notes!`
+
+`On 5,10, 12:`
+
+    `5 - I think the videos are types of resource/output - they should be easily reachable from the menu (not hidden in one page) - I think either it has it’s own menu button, or is on a drop down menu from resources/outputs.`
+    `10 - That should be fine, maybe could add word files?`
+    `12 - I think every page (they keep the sense of CECAN being a hive of activity with lots of outside interest), but I know Nigel was less convinced.`
+
+
+`Others`
+
+    `7 - yes - but I think the static text will need to be changed (editorial)`
+
+
+`Pete`
+

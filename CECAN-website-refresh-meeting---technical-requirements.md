@@ -12,3 +12,5 @@
 5. Videos will remain, but the template will change to include a padding after the title. The design with 2 columns will remain, but the size of the thumbnail will be smaller.
 [?] Should this be kept in the main menu? Which title? 
 6. The events content type will remain as it is, but the views will be changed. Instead of two views with a list of forthcoming and past events, there will be a single landing page with the block of current events by default, and a link (ideally a tab) for the previous events.
+7. Join us will be renamed to fellowship, this includes refactoring the urls for SEO purposes. The static contents from the landing page will be removed.
+8. Blog content type will be updated to include a new field "category". Categories are open for editors. The landing page of the blogs will include a new block displaying these categories sorted alphabetically to filter by them. This will require also templates for the taxonomy formatting. 
